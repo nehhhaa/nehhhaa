@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="./Neha%E2%80%99s%20Dreamy%20Coding%20Cosmos.png" width="100%" alt="Neha - Building Beyond Code"/>
-</p><!-- ═══════════ HERO ═══════════ -->
+ <!-- ═══════════ HERO ═══════════ -->
 
 <div align="center">
 
