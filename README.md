@@ -1,167 +1,142 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0B1020&height=220&section=header&text=NEHA.exe&fontSize=75&fontColor=00E5FF&fontAlignY=42&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descSize=16&descColor=C4B5FD&animation=fadeIn" width="100%"/>
+<img src="./assets/neha-digital-universe.svg" width="100%" alt="Neha V Jadhav — Digital Universe"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=650&lines=Computer+Science+Engineering+Student;Software+Development+%7C+AI%2FML;Building.+Learning.+Improving.;One+commit+at+a+time." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2600&pause=850&color=75E8FF&center=true&vCenter=true&width=720&lines=Computer+Science+Engineering+Student;Software+Development+%7C+AI%2FML;Learning+by+building+real+projects;Turning+ideas+into+working+software" alt="Animated developer introduction"/>
+
+<img src="https://komarev.com/ghpvc/?username=nehhhaa&style=for-the-badge&color=635BFF&label=PROFILE+VISITS" alt="Profile visits"/>
 
 </div>
 
 ---
 
-### `01 / SYSTEM PROFILE`
+## 01 // DEVELOPER PROFILE
 
-```text
-USER       : Neha V Jadhav
-IDENTITY   : Developer in Progress
-DOMAIN     : Software Engineering
-INTERESTS  : AI/ML | DSA | Web Development
-MISSION    : Build technology that solves real problems
-STATUS     : Always Learning
+```python
+class Neha:
+    role = "Computer Science Engineering Student"
+    interests = ["Software Engineering", "AI / ML", "DSA"]
+    languages = ["Python", "Java", "C"]
+    mindset = "Learn -> Build -> Test -> Improve"
+
+    def mission(self):
+        return "Build useful software and keep getting better."
 ```
 
-I'm a Computer Science Engineering student interested in software development, intelligent applications and solving practical problems through code.
+I enjoy turning ideas into practical applications, exploring intelligent systems, and strengthening the fundamentals behind good software.
 
----
-
-### `02 / TECHNOLOGY MATRIX`
+## 02 // TECHNOLOGY CONSTELLATION
 
 <div align="center">
+<img src="./assets/technology-constellation.svg" width="100%" alt="Technology constellation connecting software engineering, programming, AI, web and developer tools"/>
 
-| DOMAIN | TECHNOLOGIES |
-|:---|:---|
-| Languages | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) |
-| Web | ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) |
-| Tools | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white) |
-| Data & ML | ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) |
+**LANGUAGES**
 
+<img src="https://skillicons.dev/icons?i=python,java,c" alt="Python, Java and C"/>
+
+**WEB & DATA**
+
+<img src="https://skillicons.dev/icons?i=html,css,js,mysql" alt="HTML, CSS, JavaScript and MySQL"/>
+
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,linux" alt="Git, GitHub, VS Code, IntelliJ IDEA and Linux"/>
+
+**ML TOOLING**
+
+<img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
 </div>
 
----
-
-### `03 / DEPLOYED & FEATURED PROJECTS`
+## 03 // PROJECT DOCK
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>01. STOCK PREDICTION</h3>
+### ◈ Stock Price Prediction
+<sub>MACHINE LEARNING · DEPLOYED</sub>
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-8B5CF6?style=flat-square"/>
+Predicts stock prices from historical data using regression features.
 
-Predicting stock prices using historical market data and regression techniques.
+**Built with:** Python · Scikit-learn · Streamlit
 
-**Stack:** Python · Scikit-learn · Streamlit
-
-[↗ Source Code](https://github.com/nehhhaa/Stock-Price-Prediction)
-
-[↗ Live Application](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdx.streamlit.app/)
+[OPEN SOURCE ↗](https://github.com/nehhhaa/Stock-Price-Prediction) · [LIVE DEMO ↗](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdx.streamlit.app/)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>02. PERSONAL PORTFOLIO</h3>
+### ◈ Personal Portfolio
+<sub>WEB DEVELOPMENT</sub>
 
-<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-06B6D4?style=flat-square"/>
+A personal website presenting my profile, skills and work.
 
-A personal website presenting my developer profile and work.
+**Built with:** HTML · CSS · JavaScript
 
-**Stack:** HTML · CSS · JavaScript
-
-[↗ Source Code](https://github.com/nehhhaa/resume-website)
+[OPEN SOURCE ↗](https://github.com/nehhhaa/resume-website)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<h3>03. STUDENT REGISTRATION</h3>
+### ◈ Online Student Registration
+<sub>WEB APPLICATION · LIVE</sub>
 
-<img src="https://img.shields.io/badge/WEB_APPLICATION-EC4899?style=flat-square"/>
+A web-based interface for student registration.
 
-An online student registration interface.
+**Built with:** HTML · CSS · JavaScript
 
-**Stack:** HTML · CSS · JavaScript
-
-[↗ Source Code](https://github.com/nehhhaa/online-student-registration)
-
-[↗ Live Website](https://neha-registration.ct.ws/)
+[OPEN SOURCE ↗](https://github.com/nehhhaa/online-student-registration) · [LIVE SITE ↗](https://neha-registration.ct.ws/)
 
 </td>
 <td width="50%" valign="top">
 
-<h3>04. DSA WITH PYTHON</h3>
+### ◈ DSA with Python
+<sub>PROGRAMMING PRACTICE</sub>
 
-<img src="https://img.shields.io/badge/PROBLEM_SOLVING-F59E0B?style=flat-square"/>
+A repository for practising data structures and algorithms in Python.
 
-A repository for practising data structures and algorithms using Python.
+**Built with:** Python
 
-**Stack:** Python
-
-[↗ Source Code](https://github.com/nehhhaa/DSA-Python)
+[OPEN SOURCE ↗](https://github.com/nehhhaa/DSA-Python)
 
 </td>
 </tr>
 </table>
 
----
+## 04 // CURRENT RESEARCH
 
-### `04 / GITHUB TELEMETRY`
+| AREA | CURRENT DIRECTION |
+|:--|:--|
+| Software development | Writing clear, maintainable programs |
+| Problem solving | Data structures and algorithms |
+| AI / ML | Understanding models and building applications |
+| CS foundations | Strengthening core computer science concepts |
+
+## 05 // GITHUB TELEMETRY
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nehhhaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=00E5FF&icon_color=C084FC"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=nehhhaa&show_icons=true&hide_border=true&bg_color=0B1020&title_color=75E8FF&text_color=DCE7FF&icon_color=B69BFF&rank_icon=github" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehhhaa&layout=compact&hide_border=true&bg_color=0B1020&title_color=75E8FF&text_color=DCE7FF" alt="Most used languages"/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehhhaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0B1020&title_color=00E5FF"/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=nehhhaa&theme=tokyonight&hide_border=true&background=0B1020&ring=00E5FF&fire=EC4899&currStreakLabel=C084FC"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=nehhhaa&hide_border=true&background=0B1020&ring=75E8FF&fire=FF8CD8&currStreakLabel=B69BFF&sideLabels=DCE7FF&dates=91A4C8" alt="GitHub contribution streak"/>
 
 </div>
 
----
-
-### `05 / CURRENT OPERATIONS`
-
-```python
-learning = [
-    "Data Structures & Algorithms",
-    "Java Development",
-    "Artificial Intelligence",
-    "Machine Learning",
-    "Computer Science Fundamentals"
-]
-
-objective = "Become a strong software engineer"
-
-while True:
-    learn()
-    build()
-    solve_problems()
-    improve()
-```
-
----
-
-### `06 / ESTABLISH CONNECTION`
+## 06 // CONNECT TO THE DEVELOPER
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/neha-v-jadhav-5628b0329/">
-<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:neha031105@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://github.com/nehhhaa">
-<img src="https://img.shields.io/badge/GITHUB-Explore-181717?style=for-the-badge&logo=github"/>
-</a>
+<a href="https://www.linkedin.com/in/neha-v-jadhav-5628b0329/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:neha031105@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://github.com/nehhhaa"><img src="https://img.shields.io/badge/GitHub-Explore-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
 
-**`DREAM IN CODE. BUILD WITH PURPOSE.`**
+<sub>DESIGNED TO EXPLORE. BUILT TO KEEP EVOLVING.</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:06B6D4&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:101A3B,55:35216C,100:087E9B" width="100%" alt="Blue and violet footer"/>
 
 </div>
