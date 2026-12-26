@@ -1,99 +1,110 @@
- <!-- ═══════════ HERO ═══════════ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05010D,40:24004A,100:00D4FF&height=230&section=header&text=NEHA&fontSize=80&fontColor=FFFFFF&fontAlignY=38&desc=BUILDING%20BEYOND%20CODE&descSize=18&descAlignY=60&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:7F00FF,50:00C9FF,100:FF4ECD&text=NEHA%20V%20JADHAV&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=BUILDING%20BEYOND%20CODE&descAlignY=60&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=9D65FF&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Exploring+AI+%26+Machine+Learning;Turning+Ideas+Into+Applications;Learning.+Building.+Improving." />
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nehhhaa)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/neha-v-jadhav-5628b0329/)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00C9FF&center=true&vCenter=true&width=650&lines=Software+Developer+in+Progress;Exploring+Artificial+Intelligence;Learning+Data+Structures+%26+Algorithms;Turning+Ideas+Into+Code" />
 
 </div>
 
 ---
 
-## ◈ 01 / ABOUT THE DEVELOPER
+## ✦ ABOUT ME
 
-```text
-NAME       : NEHA V JADHAV
-ROLE       : CSE ENGINEERING STUDENT
-FOCUS      : SOFTWARE DEVELOPMENT
-INTERESTS  : AI / ML / FULL STACK
-MINDSET    : BUILD • BREAK • LEARN • REPEAT
+```yaml
+name: Neha V Jadhav
+role: Computer Science Engineering Student
+focus:
+  - Software Development
+  - Artificial Intelligence & Machine Learning
+  - Data Structures & Algorithms
+  - Problem Solving
+currently_learning:
+  - Java
+  - Python
+  - Computer Science Fundamentals
+goal: Build impactful technology and become a strong software engineer.
 ```
 
-I'm a Computer Science and Engineering student interested in building useful software, exploring intelligent systems, and solving real-world problems through technology.
-
-- Developing projects using Python, Java and C.
-- Exploring AI, Machine Learning and application development.
-- Strengthening Data Structures and Algorithms.
-- Learning backend development, databases and cloud technologies.
+- 💻 Interested in building practical software solutions.
+- 🧠 Exploring AI/ML and intelligent applications.
+- 🚀 Improving programming and problem-solving skills.
+- 🌱 Always learning, building and experimenting.
 
 ---
 
-## ◈ 02 / TECHNOLOGY UNIVERSE
+## ⚡ TECH STACK
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,html,css,js,mysql,git,github,vscode,idea,linux&theme=dark" />
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,c,js" />
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css" />
+
+### Tools & Technologies
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,mysql,linux" />
 
 </div>
 
-**Currently exploring:** Machine Learning · FastAPI · Streamlit · SQL · Backend Development
-
 ---
 
-## ◈ 03 / SELECTED PROJECTS
+## 🚀 FEATURED PROJECTS
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◉ Stock Price Prediction
+### 📈 Stock Price Prediction
 
-Machine learning application for stock price prediction using historical market data.
+Machine learning project for predicting stock prices using historical data.
 
-**Stack:** Python · Pandas · Scikit-learn · Streamlit
+**Tech:** Python · Scikit-learn · Streamlit
 
-[VIEW PROJECT →](https://github.com/nehhhaa/Stock-Price-Prediction)
+[View Repository](https://github.com/nehhhaa/Stock-Price-Prediction)
+
+[Live Demo](https://stock-price-prediction-73j2v6tquwdzrgn5uxtxdx.streamlit.app/)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◉ Multi-Agent Dev System
+### 🌐 Personal Portfolio
 
-A multi-agent software development project exploring automated planning, code generation and testing.
+A personal website showcasing my developer profile and work.
 
-**Stack:** Python · AI Agents · Streamlit
+**Tech:** HTML · CSS · JavaScript
 
-[VIEW PROJECT →](https://github.com/nehhhaa/multi-agent-dev-system)
+[View Repository](https://github.com/nehhhaa/resume-website)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◉ Developer Portfolio
+### 📝 Online Student Registration
 
-A personal website showcasing projects, skills and professional information.
+A web-based student registration form.
 
-**Stack:** HTML · CSS · JavaScript
+**Tech:** HTML · CSS · JavaScript
 
-[VIEW PROJECT →](https://github.com/nehhhaa/resume-website)
+[View Repository](https://github.com/nehhhaa/online-student-registration)
+
+[Live Demo](https://neha-registration.ct.ws/)
 
 </td>
-<td width="50%" valign="top">
+<td width="50%">
 
-### ◉ Online Registration System
+### 🧩 DSA with Python
 
-A web-based student registration application.
+A programming practice repository focused on data structures and algorithms.
 
-**Stack:** HTML · CSS · JavaScript
+**Tech:** Python
 
-[VIEW PROJECT →](https://github.com/nehhhaa/online-student-registration)
+[View Repository](https://github.com/nehhhaa/DSA-Python)
 
 </td>
 </tr>
@@ -101,39 +112,54 @@ A web-based student registration application.
 
 ---
 
-## ◈ 04 / GITHUB PERFORMANCE
+## 📊 GITHUB ANALYTICS
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nehhhaa&show_icons=true&hide_border=true&bg_color=080512&title_color=AD78FF&icon_color=00D4FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nehhhaa&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehhhaa&layout=compact&hide_border=true&bg_color=080512&title_color=AD78FF&text_color=FFFFFF" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nehhhaa&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=nehhhaa&bg_color=080512&color=AD78FF&line=00D4FF&point=FFFFFF&hide_border=true" />
+<img width="70%" src="https://streak-stats.demolab.com?user=nehhhaa&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## ◈ 05 / CURRENT MISSION
+## 🎯 CURRENT FOCUS
 
-- [ ] Master Data Structures and Algorithms.
-- [ ] Build production-quality software applications.
-- [ ] Develop stronger AI/ML projects.
-- [ ] Contribute to open source.
-- [ ] Improve backend and cloud engineering skills.
+- Strengthening DSA and problem-solving.
+- Building projects with Python and Java.
+- Exploring AI/ML applications.
+- Learning software engineering fundamentals.
+- Preparing for software development opportunities.
+
+---
+
+## 🌐 CONNECT WITH ME
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/neha-v-jadhav-5628b0329/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<a href="https://github.com/nehhhaa">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="mailto:neha031105@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-### THINK. BUILD. EVOLVE.
+### ✨ DREAM. BUILD. DEBUG. REPEAT.
 
-**Thanks for exploring my digital workspace.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,50:24004A,100:05010D&height=110&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF4ECD,50:7F00FF,100:00C9FF&height=100&section=footer" width="100%" />
 
 </div>
-## ◈ 06 / CONTRIBUTION DIMENSION
-
-![3D Contributions](./profile-3d-contrib/profile-night-rainbow.svg)
