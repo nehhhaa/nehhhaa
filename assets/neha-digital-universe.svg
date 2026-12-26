@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Neha V Jadhav — Digital Universe</title>
+<desc id="desc">A futuristic 3D-inspired developer workspace with a glowing isometric core, orbiting nodes, code panels and a deep navy starfield.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#070B19"/><stop offset=".55" stop-color="#111A38"/><stop offset="1" stop-color="#21123D"/></linearGradient>
+ <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#7DF9FF"/><stop offset="1" stop-color="#3478FF"/></linearGradient>
+ <linearGradient id="violet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#D8A7FF"/><stop offset="1" stop-color="#7547FF"/></linearGradient>
+ <linearGradient id="pink" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FF9BE7"/><stop offset="1" stop-color="#A84DFF"/></linearGradient>
+ <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8DEBFF" stop-opacity=".22"/><stop offset="1" stop-color="#8A65FF" stop-opacity=".04"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#83B9FF" stroke-opacity=".11" stroke-width="1"/></pattern>
+</defs>
+<rect width="1200" height="390" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="390" rx="24" fill="url(#grid)"/>
+<g fill="#B9D9FF" opacity=".75"><circle cx="75" cy="60" r="1.5"/><circle cx="180" cy="305" r="1.4"/><circle cx="400" cy="48" r="1.2"/><circle cx="1090" cy="80" r="1.6"/><circle cx="1035" cy="320" r="1.2"/><circle cx="740" cy="42" r="1.1"/><circle cx="850" cy="350" r="1.5"/></g>
+<ellipse cx="855" cy="210" rx="260" ry="118" fill="none" stroke="#6EDFFF" stroke-opacity=".28" stroke-width="1.5" transform="rotate(-18 855 210)"/>
+<ellipse cx="855" cy="210" rx="220" ry="92" fill="none" stroke="#B78CFF" stroke-opacity=".35" stroke-width="1.5" transform="rotate(28 855 210)"/>
+<g filter="url(#glow)">
+ <path d="M850 92 956 151 850 212 744 151Z" fill="#6BEAFF" fill-opacity=".20" stroke="#73E8FF" stroke-width="2"/>
+ <path d="M744 151 850 212 850 332 744 270Z" fill="#2678C8" fill-opacity=".22" stroke="#5CBFFF" stroke-width="2"/>
+ <path d="M956 151 850 212 850 332 956 270Z" fill="#8E58F8" fill-opacity=".25" stroke="#B28BFF" stroke-width="2"/>
+ <path d="M850 116 925 158 850 201 775 158Z" fill="url(#glass)" stroke="#A9F6FF" stroke-opacity=".9"/>
+ <path d="M775 158 850 201 850 288 775 245Z" fill="#153D67" fill-opacity=".8" stroke="#6BEAFF"/>
+ <path d="M925 158 850 201 850 288 925 245Z" fill="#45266F" fill-opacity=".8" stroke="#C09AFF"/>
+</g>
+<g fill="none" stroke-width="1.5" opacity=".9"><path d="M850 92V55" stroke="#7DF9FF"/><path d="M956 151 1022 117" stroke="#C59BFF"/><path d="M744 151 680 115" stroke="#7DF9FF"/></g>
+<g filter="url(#glow)"><circle cx="850" cy="54" r="5" fill="#7DF9FF"/><circle cx="1023" cy="116" r="5" fill="#D0A5FF"/><circle cx="680" cy="114" r="5" fill="#7DF9FF"/><circle cx="1042" cy="253" r="4" fill="#FF9BE7"/></g>
+<g transform="translate(78 82)">
+ <text x="0" y="0" fill="#8FEAFF" font-family="monospace" font-size="13" letter-spacing="4">DEVELOPER PROFILE / 001</text>
+ <text x="0" y="76" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="57" font-weight="700" letter-spacing="-1">NEHA V JADHAV</text>
+ <text x="2" y="116" fill="#A9B9E8" font-family="monospace" font-size="17" letter-spacing="2">SOFTWARE • AI/ML • PROBLEM SOLVING</text>
+ <rect x="0" y="151" width="360" height="1" fill="#65DFFF" opacity=".65"/>
+ <text x="0" y="184" fill="#D9E8FF" font-family="monospace" font-size="15">[ LEARN ]  [ BUILD ]  [ ITERATE ]</text>
+ <text x="0" y="230" fill="#7C91BC" font-family="monospace" font-size="12">TURNING CURIOSITY INTO WORKING SOFTWARE.</text>
+</g>
+<g transform="translate(980 292)" opacity=".9"><rect width="145" height="48" rx="8" fill="url(#glass)" stroke="#6BDFFF" stroke-opacity=".55"/><text x="14" y="19" fill="#8FEAFF" font-family="monospace" font-size="9" letter-spacing="1.5">SYSTEM STATUS</text><circle cx="17" cy="33" r="3.5" fill="#65F0B5"/><text x="28" y="37" fill="#E2F4FF" font-family="monospace" font-size="11">BUILDING</text></g>
+</svg>
